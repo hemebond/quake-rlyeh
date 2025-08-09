@@ -1,0 +1,2 @@
+Everything here is intended to be legal. If it is not, notify me at daemon@daemonforge.org and I will resolve the issue immediately.
+-daemon

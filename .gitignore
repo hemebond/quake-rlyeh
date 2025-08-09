@@ -1,0 +1,6 @@
+# Compiled progs files
+*.dat
+*.lno
+
+# Data files
+*.pk3
